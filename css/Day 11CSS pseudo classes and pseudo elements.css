@@ -1,0 +1,116 @@
+/* hover state:
+               >>pointing the curser on the button */
+
+/* button:hover{ 
+    color:white;
+    background-color: black;
+    cursor: pointer;
+} */
+
+/* active state:
+                >>when we hold left key of the mouse it will be in active state*/
+
+/* button:active{
+    border: 5px solid red;
+}
+ */
+/* focus state:
+              >>indicating you already visited that button/or open or clicked the button */
+
+/* button:focus{
+    color: aliceblue;
+    background-color: aqua;
+} */
+
+/* anchor visited link state */
+
+/* a:link{
+    color: red;
+}
+
+a:visited{
+    color: green;
+}
+
+span{
+    padding:8px;
+    margin:8px;
+    background-color: yellow;
+}  */
+
+/* first child */
+
+/* span:first-child{
+    background-color: red;
+ */
+
+/* last child */
+
+/* span:last-child{
+    background-color: red;
+} */
+
+/* for nth no. of child */
+
+/* span:nth-child(3){
+    background-color: red;
+} */
+
+/* style for even and odd child no. */
+/* span:nth-child(even){
+    background-color: red;
+} */
+
+/* pseudo elements : before */
+
+/* h1::before{
+content: "hello";
+color: white;
+background-color: black;
+}
+
+/* pseudo elements : after */
+
+h1::after{
+content: "morning";
+} */
+
+/* .shape{
+    margin: 100px;
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    border-radius: 50%;
+    position: relative;
+}
+
+.shape::before{
+     content: "";
+    width: 50px;
+    height: 50px;
+    background-color: yellow;
+    position: absolute;
+    top:0;
+    left:0;
+    border-radius: 80%;
+   
+}
+
+/* px,%,em,rem,,vh,vw */
+/* 
+.shape::after{
+     content: "";
+    width: 50px;
+    height: 50px;
+    background-color: yellow;
+    position: absolute;
+    top:0;
+    right:0;
+    border-radius: 80%;
+   
+} */ 
+
+
+
+
+

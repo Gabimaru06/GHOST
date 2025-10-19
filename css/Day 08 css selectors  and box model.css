@@ -1,0 +1,66 @@
+ /* 1- element selector */
+
+/* h2,{
+    color: yellow;
+    background-color: black; 
+}
+/* p{ 
+    color: yellow;
+    background-color: black;
+}  */
+
+/* 2- element selector list */
+
+/* h2,p{
+    color: yellow;
+    background-color: black;
+    } */
+
+    /* 3- universal selesctor [*] */
+
+/* *{
+    color: brown;
+    border: 2px solid red;
+    background-color: blue;
+} */
+
+/* 4- ID selesctor */
+
+/* #h2count3{
+        color: brown;
+    border: 2px solid red;
+    background-color: blue;
+} */
+
+/* 5- class selector [.]*/
+
+/* .h2ClassSelector{
+        color: pink;
+    border: 5px solid blue;
+    background-color: black;
+    width: 50;
+    height: 50;
+    border-radius: 50%;
+}
+
+/* units in css 
+   px,%,vh,vw,rem,em*/
+
+   /* 6- Descendent selectors */
+
+   /* li a{
+    color: white;
+    background: black;
+   } */ 
+
+   /* 7- Direct child selector */
+   /* b > {
+    color: pink;
+    background-color: blue;
+   } */
+
+   h6{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 30px;
+   }

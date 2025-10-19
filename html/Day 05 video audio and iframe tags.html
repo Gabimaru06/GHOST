@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>day 05 video audio and iframe tags</title>
+    </head>
+    <body>
+        <h6>Here is your video</h6>
+
+        <!-- mp4- for audio, .ogg- it goes for both audio and video 
+             with controls i can generate mute fast play stop options in video-->
+
+        <video controls autoplay loop width="300"height="200">
+            <source src="sample.mp4"type="video/mp4"/>
+            <!-- <source src=""type="video/mp4"/> -->
+             hey your browser is not support the video tag
+        </video>
+
+             <!-- audio teg "audio/mp3
+               ogg for booth audio and video"-->
+
+        <audio controls autoplay loop>
+          <source src="song.mp3"type="audio/mp3"/>
+        </audio>
+
+        <!-- iframe tags
+             to add youtube videos -->
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/p6ca7gq5H70?si=jNkyyQj-1spb3Wt4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>   
+    </body>
+</html>

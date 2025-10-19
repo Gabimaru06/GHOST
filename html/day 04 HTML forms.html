@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+   <head>
+       <title>Day 04 html forms</title>
+   </head>
+   <body>
+
+
+
+    <br/>
+    <br/>
+    
+   <!-- forms -->
+
+   <table>
+    <tr>
+        <td><label>Username:</label></td>
+        <td><input type="text"placeholder="Enter your username"value="Blank"required/></td>
+    </tr><tr>
+        <td><label>Password:</label></td>
+        <td><input type="password"placeholder="Enter your password"value="Blank"required/></td>
+    </tr>
+    <tr>
+        <td><label>Gender:</label></td>
+        <td><input type="radio"name="Gender"checked/><lable>Male</lable>
+        <input type="radio"name="Gender"/><lable>Female</lable>
+        <input type="radio"name="Gender"/><lable>Prefer not to say</lable></td>
+    </tr>
+    <tr>
+        <td><label>DOB:</label></td>
+        <td><input type="date"placeholder="Enter your date of birth"required/></td>
+    </tr>
+    <tr>
+        <td><label>select courses yiur aware about:</label></td>
+        <td><input type="checkbox"value="c"name="course"/><label>c</label>
+        <input type="checkbox"value="cpp"name="course"/><label>c++</label>
+        <input type="checkbox"value="java"name="course"/><label>java</label>
+        <input type="checkbox"value="python"name="course"/><label>python</label></td> 
+     </tr>
+     <tr>
+        <td><label>choose your course here:</label></td>
+        <td><select>
+            <option></option>
+            <option value="web">web development</option>
+            <option value="DS">data science</option>
+            <option value="ML">ML</option>
+            <option value="BD">big data</option>
+            <option value="AI">AI</option>
+            </select>
+        </td>
+     </tr>
+     <tr>
+        <td><lable>Submit:</lable></td>
+        <td><input type="submit"/></td>
+    </tr>
+    <tr>
+        <td><lable>Reset</lable></td>
+        <td><input type="reset"/></td>
+     </tr>
+   </table>
+
+   <hr/>
+    <form>
+        <label>Username:</label>
+        <input type="text"placeholder="Enter your username"value="Blank"required/>
+         
+        <br/>
+        <br/>
+
+        <label>Password:</label>
+        <input type="password"placeholder="Enter your password"value="Blank"required/>
+         
+        <br/>
+        <br/>
+        <!-- checked- for inbuild tick 
+         value="" it will bring some value in inbox-->
+        <label>Gender</label>
+        <input type="radio"name="Gender"checked/><lable>Male</lable>
+        <input type="radio"name="Gender"/><lable>Female</lable>
+        <input type="radio"name="Gender"/><lable>Prefer not to say</lable>
+
+        <br/>
+        <br/>
+
+        <label>DOB:</label>
+        <input type="date"placeholder="Enter your date of birth"required/>
+        
+        <br/>
+        <br/>
+
+        <label>select courses yiur aware about:</label>
+        <input type="checkbox"value="c"name="course"/><label>c</label>
+        <input type="checkbox"value="cpp"name="course"/><label>c++</label>
+        <input type="checkbox"value="java"name="course"/><label>java</label>
+        <input type="checkbox"value="python"name="course"/><label>python</label>
+        
+        <br/>
+        <br/>
+
+        <label>choose your course here:</label>
+        <select>
+            <option></option>
+            <option value="web">web development</option>
+            <option value="DS">data science</option>
+            <option value="ML">ML</option>
+            <option value="BD">big data</option>
+            <option value="AI">AI</option>
+        </select>
+
+        <br/>
+        <br/>
+
+        <input type="submit"/>
+        <input type="reset"/>
+    </form>
+   </body>
+</html>

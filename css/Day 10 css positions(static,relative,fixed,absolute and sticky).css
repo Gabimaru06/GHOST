@@ -1,0 +1,79 @@
+/* position in css */
+
+/* 1 static >> it's by default
+            >> hey i just don't wanna fight with anyone else[elements],i will just occupy some empty spaace */
+
+/* div{
+    position:static ;
+    background-color: black;
+    color: white;
+    border:1px solid red;
+    /* height: 45px;
+    width: 400px; */
+    /* }  */
+
+/* 2 relative >> its relative to its original position/static/default position
+              >> offset(top,right,bottom,left)*/
+
+/* div{
+    position:relative ;
+    top: 40px;
+    right: 30px;
+    background-color: black;
+    color: white;
+    border:1px solid red;
+} */
+
+/* 3 fixed positon >>here the highlighted section will be fixed to a specific position
+                     even on scrolling either of the direction  */
+
+/* div{
+    position:fixed ;
+    top: 40px;
+    right: 30px;
+    background-color: black;
+    color: white;
+    border:1px solid red;
+}  */
+
+/* 4 absolute position >>it should always have a parent
+                       >>the parent should be of position:relative
+                       >> the offsets value are wrt the parent not wrt to the entire ui
+                       ----------------------------------------------------------------------
+                       >>if we don't have any parent for position:absolute
+                       >>then by default it considers the body as aa parent
+                       >>and body exactly acts as relative in nature*/
+
+/* #parent{
+   position: relative;
+   height: 250px;
+   width: 250px;
+   border: 2px dashed black;
+
+}
+
+
+.position{
+    position:absolute;
+    top: 0px;
+    right: 0px;
+    background-color: black;
+    color: white;
+    border:1px solid red;
+}  */
+
+/* sticky >>it will be scrolled to certain extenet and later it just get fixed or sticked to the particular position */
+
+.position{
+    position:sticky;
+    top: 30px;
+    left: 50px;px;
+    background-color: black;
+    color: white;
+    border:1px solid red;
+}
+
+
+
+
+
